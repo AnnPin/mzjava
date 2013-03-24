@@ -1,0 +1,13 @@
+jpl2-core
+jpl2-io
+jpl2-io-hadoop
+jpl2-scripts
+jpl2-ui
+jpl2-tools-qm
+jpl2-tools-mpos
+jpl2-dev-markus
+jpl2-dev-fred
+jpl2-dev-oliver
+.idea/libraries
+.idea/workspace.xml
+target

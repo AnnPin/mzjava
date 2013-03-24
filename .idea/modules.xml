@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/jpl2-core/jpl-biojava/jpl-biojava.iml" filepath="$PROJECT_DIR$/jpl2-core/jpl-biojava/jpl-biojava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jpl2-core/jpl-core/jpl-core.iml" filepath="$PROJECT_DIR$/jpl2-core/jpl-core/jpl-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jpl2-io/jpl-io/jpl-io.iml" filepath="$PROJECT_DIR$/jpl2-io/jpl-io/jpl-io.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jpl2-io/jpl-io-jrap/jpl-io-jrap.iml" filepath="$PROJECT_DIR$/jpl2-io/jpl-io-jrap/jpl-io-jrap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jpl2.iml" filepath="$PROJECT_DIR$/jpl2.iml" />
+    </modules>
+  </component>
+</project>
+
