@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/distribution/distribution.iml" filepath="$PROJECT_DIR$/distribution/distribution.iml" />
       <module fileurl="file://$PROJECT_DIR$/jpl2-core/jpl-biojava/jpl-biojava.iml" filepath="$PROJECT_DIR$/jpl2-core/jpl-biojava/jpl-biojava.iml" />
       <module fileurl="file://$PROJECT_DIR$/jpl2-core/jpl-core/jpl-core.iml" filepath="$PROJECT_DIR$/jpl2-core/jpl-core/jpl-core.iml" />
       <module fileurl="file://$PROJECT_DIR$/jpl2-io/jpl-io/jpl-io.iml" filepath="$PROJECT_DIR$/jpl2-io/jpl-io/jpl-io.iml" />
