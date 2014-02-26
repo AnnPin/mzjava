@@ -15,10 +15,10 @@
 
             <!-- Now, select which projects to include in this module-set. -->
             <includes>
-                <include>org.expasy.jpl2:jpl-core</include>
-                <include>org.expasy.jpl2:jpl-io</include>
-                <include>org.expasy.jpl2:jpl-io-jrap</include>
-                <include>org.expasy.jpl2:jpl-biojava</include>
+                <include>org.expasy.mzjava:mzjava-core</include>
+                <include>org.expasy.mzjava:mzjava-io</include>
+                <include>org.expasy.mzjava:mzjava-glycomics</include>
+                <include>org.expasy.mzjava:mzjava-biojava</include>
             </includes>
             <binaries>
                 <outputDirectory>/</outputDirectory>
