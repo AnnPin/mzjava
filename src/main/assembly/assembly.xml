@@ -33,7 +33,7 @@
             <useProjectArtifact>true</useProjectArtifact>
             <scope>runtime</scope>
             <excludes>
-                <exclude>*jpl*</exclude>
+                <exclude>*mzjava*</exclude>
             </excludes>
         </dependencySet>
     </dependencySets>

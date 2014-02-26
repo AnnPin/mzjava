@@ -4,6 +4,10 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
+    <properties>
+        <maven.build.timestamp.format>yyyyMMdd</maven.build.timestamp.format>
+    </properties>
+
     <parent>
         <artifactId>mzjava</artifactId>
         <groupId>org.expasy.mzjava</groupId>
@@ -17,8 +21,9 @@
 
     <name>Distribution</name>
 
-    <!-- NOTE: These dependency declarations are only required to sort this project to the
-         end of the line in the multimodule build.
+    <!--
+         NOTE: These dependency declarations are only required to sort this project to the
+         end in the multimodule build.
     -->
     <dependencies>
         <dependency>
@@ -36,20 +41,36 @@
             <artifactId>mzjava-biojava</artifactId>
             <version>${project.version}</version>
         </dependency>
+        <dependency>
+            <groupId>org.expasy.mzjava</groupId>
+            <artifactId>mzjava-glycomics</artifactId>
+            <version>${project.version}</version>
+        </dependency>
 
-        <!--<dependency>-->
-        <!--<groupId>org.expasy.jpl2</groupId>-->
-        <!--<artifactId>jpl-core</artifactId>-->
-        <!--<version>2.0.0-rc1</version>-->
-        <!--<classifier>javadoc</classifier>-->
-        <!--</dependency>-->
-
-        <!--<dependency>-->
-        <!--<groupId>org.expasy.jpl2</groupId>-->
-        <!--<artifactId>jpl-core</artifactId>-->
-        <!--<version>2.0.0-rc1</version>-->
-        <!--<classifier>sources</classifier>-->
-        <!--</dependency>-->
+        <dependency>
+            <groupId>org.expasy.mzjava</groupId>
+            <artifactId>mzjava-core</artifactId>
+            <version>${project.version}</version>
+            <classifier>sources</classifier>
+        </dependency>
+        <dependency>
+            <groupId>org.expasy.mzjava</groupId>
+            <artifactId>mzjava-io</artifactId>
+            <version>${project.version}</version>
+            <classifier>sources</classifier>
+        </dependency>
+        <dependency>
+            <groupId>org.expasy.mzjava</groupId>
+            <artifactId>mzjava-biojava</artifactId>
+            <version>${project.version}</version>
+            <classifier>sources</classifier>
+        </dependency>
+        <dependency>
+            <groupId>org.expasy.mzjava</groupId>
+            <artifactId>mzjava-glycomics</artifactId>
+            <version>${project.version}</version>
+            <classifier>sources</classifier>
+        </dependency>
     </dependencies>
 
     <build>
@@ -64,6 +85,8 @@
                             <goal>single</goal>
                         </goals>
                         <configuration>
+                            <finalName>MzJava-${project.version}-${maven.build.timestamp}</finalName>
+                            <outputDirectory>assembly</outputDirectory>
                             <descriptors>
                                 <descriptor>../src/main/assembly/assembly.xml</descriptor>
                             </descriptors>
