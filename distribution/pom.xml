@@ -4,10 +4,6 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <properties>
-        <maven.build.timestamp.format>yyyyMMdd</maven.build.timestamp.format>
-    </properties>
-
     <parent>
         <artifactId>mzjava</artifactId>
         <groupId>org.expasy.mzjava</groupId>
@@ -76,6 +72,26 @@
     <build>
         <plugins>
             <plugin>
+                <groupId>com.github.goldin</groupId>
+                <artifactId>timestamp-maven-plugin</artifactId>
+                <version>0.2.5</version>
+                <executions>
+                    <execution>
+                        <id>set-build-timestamp</id>
+                        <goals>
+                            <goal>timestamp</goal>
+                        </goals>
+                        <phase>validate</phase>
+                        <configuration>
+                            <timestamp>
+                                <property>timestamp</property>
+                                <pattern>yyyyMMdd</pattern>
+                            </timestamp>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
                 <artifactId>maven-assembly-plugin</artifactId>
                 <executions>
                     <execution>
@@ -85,7 +101,7 @@
                             <goal>single</goal>
                         </goals>
                         <configuration>
-                            <finalName>MzJava-${project.version}-${maven.build.timestamp}</finalName>
+                            <finalName>MzJava-${project.version}-${timestamp}</finalName>
                             <outputDirectory>assembly</outputDirectory>
                             <descriptors>
                                 <descriptor>../src/main/assembly/assembly.xml</descriptor>
