@@ -3,11 +3,13 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/distribution/distribution.iml" filepath="$PROJECT_DIR$/distribution/distribution.iml" />
-      <module fileurl="file://$PROJECT_DIR$/jpl2-core/jpl-biojava/jpl-biojava.iml" filepath="$PROJECT_DIR$/jpl2-core/jpl-biojava/jpl-biojava.iml" />
-      <module fileurl="file://$PROJECT_DIR$/jpl2-core/jpl-core/jpl-core.iml" filepath="$PROJECT_DIR$/jpl2-core/jpl-core/jpl-core.iml" />
-      <module fileurl="file://$PROJECT_DIR$/jpl2-io/jpl-io/jpl-io.iml" filepath="$PROJECT_DIR$/jpl2-io/jpl-io/jpl-io.iml" />
-      <module fileurl="file://$PROJECT_DIR$/jpl2-io/jpl-io-jrap/jpl-io-jrap.iml" filepath="$PROJECT_DIR$/jpl2-io/jpl-io-jrap/jpl-io-jrap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/distribution/distribution.iml" filepath="$PROJECT_DIR$/distribution/distribution.iml" />
       <module fileurl="file://$PROJECT_DIR$/jpl2.iml" filepath="$PROJECT_DIR$/jpl2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/mzjava.iml" filepath="$PROJECT_DIR$/mzjava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jpl2-core/mzjava-biojava/mzjava-biojava.iml" filepath="$PROJECT_DIR$/jpl2-core/mzjava-biojava/mzjava-biojava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jpl2-core/mzjava-core/mzjava-core.iml" filepath="$PROJECT_DIR$/jpl2-core/mzjava-core/mzjava-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jpl2-core/mzjava-glycomics/mzjava-glycomics.iml" filepath="$PROJECT_DIR$/jpl2-core/mzjava-glycomics/mzjava-glycomics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/jpl2-io/mzjava-proteomics/mzjava-proteomics.iml" filepath="$PROJECT_DIR$/jpl2-io/mzjava-proteomics/mzjava-proteomics.iml" />
     </modules>
   </component>
 </project>

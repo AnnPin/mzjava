@@ -29,7 +29,7 @@
         </dependency>
         <dependency>
             <groupId>org.expasy.mzjava</groupId>
-            <artifactId>mzjava-io</artifactId>
+            <artifactId>mzjava-proteomics</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -51,7 +51,7 @@
         </dependency>
         <dependency>
             <groupId>org.expasy.mzjava</groupId>
-            <artifactId>mzjava-io</artifactId>
+            <artifactId>mzjava-proteomics</artifactId>
             <version>${project.version}</version>
             <classifier>sources</classifier>
         </dependency>

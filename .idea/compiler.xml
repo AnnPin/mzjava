@@ -15,7 +15,33 @@
       <entry name="?*.tld" />
       <entry name="?*.ftl" />
     </wildcardResourcePatterns>
-    <annotationProcessing enabled="false" useClasspath="true" />
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="false">
+        <processorPath useClasspath="true" />
+      </profile>
+      <profile default="false" name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="true" />
+        <module name="jpl-biojava" />
+        <module name="jpl-core" />
+        <module name="mzjava-biojava" />
+        <module name="mzjava-core" />
+        <module name="mzjava-glycomics" />
+        <module name="mzjava-proteomics" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="jpl-biojava" target="1.6" />
+      <module name="jpl-core" target="1.6" />
+      <module name="jpl-io" target="1.6" />
+      <module name="mzjava-biojava" target="1.6" />
+      <module name="mzjava-core" target="1.6" />
+      <module name="mzjava-glycomics" target="1.6" />
+      <module name="mzjava-io" target="1.6" />
+      <module name="mzjava-proteomics" target="1.6" />
+    </bytecodeTargetLevel>
   </component>
 </project>
 
