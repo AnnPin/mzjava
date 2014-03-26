@@ -14,9 +14,9 @@
     <packaging>pom</packaging>
 
     <modules>
-        <module>jpl2-core/jpl-biojava</module>
-        <module>jpl2-core/jpl-core</module>
+        <module>jpl2-core/mzjava-core</module>
         <module>jpl2-io/jpl-io</module>
+        <module>jpl2-core/mzjava-biojava</module>
         <module>jpl2-core/mzjava-glycomics</module>
         <module>distribution</module>
     </modules>
