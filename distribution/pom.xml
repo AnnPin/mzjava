@@ -101,7 +101,8 @@
                             <goal>single</goal>
                         </goals>
                         <configuration>
-                            <finalName>MzJava-${project.version}-${timestamp}</finalName>
+                            <!--<finalName>MzJava-${project.version}-${timestamp}</finalName>-->
+                            <finalName>MzJava-${project.version}</finalName>
                             <outputDirectory>assembly</outputDirectory>
                             <descriptors>
                                 <descriptor>../src/main/assembly/assembly.xml</descriptor>
