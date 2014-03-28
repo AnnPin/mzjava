@@ -94,4 +94,11 @@
             </plugin>
         </plugins>
     </build>
+
+    <distributionManagement>
+        <repository>
+            <id>maven-daily</id>
+            <url>file:///var/www/html/maven/daily/</url>
+        </repository>
+    </distributionManagement>
 </project>
