@@ -98,7 +98,7 @@
     <distributionManagement>
         <repository>
             <id>maven-daily</id>
-            <url>file:///var/www/html/maven/daily/</url>
+            <url>file:///var/www/html/maven/</url>
         </repository>
     </distributionManagement>
 </project>
