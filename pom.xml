@@ -14,10 +14,11 @@
     <packaging>pom</packaging>
 
     <modules>
-        <module>jpl2-core/mzjava-core</module>
-        <module>jpl2-io/mzjava-proteomics</module>
-        <module>jpl2-core/mzjava-biojava</module>
-        <module>jpl2-core/mzjava-glycomics</module>
+        <module>mzjava-core/mzjava-core</module>
+        <module>mzjava-core/mzjava-app</module>
+        <module>mzjava-proteomics/mzjava-proteomics</module>
+        <module>mzjava-core/mzjava-biojava</module>
+        <module>mzjava-core/mzjava-glycomics</module>
         <module>distribution</module>
     </modules>
 
