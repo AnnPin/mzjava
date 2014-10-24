@@ -42,6 +42,11 @@
             <artifactId>mzjava-glycomics</artifactId>
             <version>${project.version}</version>
         </dependency>
+        <dependency>
+            <groupId>org.expasy.mzjava</groupId>
+            <artifactId>mzjava-external-io</artifactId>
+            <version>${project.version}</version>
+        </dependency>
     </dependencies>
 
     <build>

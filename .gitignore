@@ -1,0 +1,8 @@
+mzjava-core
+mzjava-proteomics
+mzjava-glycomics
+.idea
+target
+coverage-error.log
+mzjava.iml
+distribution/distribution.iml
