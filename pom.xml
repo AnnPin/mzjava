@@ -22,6 +22,7 @@
         <module>mzjava-core/mzjava-core</module>
         <module>mzjava-core/mzjava-app</module>
         <module>mzjava-proteomics/mzjava-proteomics</module>
+        <module>mzjava-glycomics/mzjava-glycomics</module>
         <module>mzjava-core/mzjava-biojava</module>
         <module>mzjava-core/mzjava-glycomics</module>
         <module>mzjava-core/mzjava-external-io</module>
