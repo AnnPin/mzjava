@@ -25,6 +25,9 @@
         <module>mzjava-glycomics/mzjava-glycomics</module>
         <module>mzjava-core/mzjava-biojava</module>
         <module>mzjava-core/mzjava-external-io</module>
+        <module>mzjava-core/mzjava-hadoop-core</module>
+        <module>mzjava-proteomics/mzjava-hadoop-proteomics</module>
+        <module>mzjava-glycomics/mzjava-hadoop-glycomics</module>
         <module>distribution</module>
     </modules>
 
