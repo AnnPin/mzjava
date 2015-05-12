@@ -20,6 +20,9 @@
                 <include>org.expasy.mzjava:mzjava-glycomics</include>
                 <include>org.expasy.mzjava:mzjava-biojava</include>
                 <include>org.expasy.mzjava:mzjava-external-io</include>
+                <include>org.expasy.mzjava:mzjava-hadoop-core</include>
+                <include>org.expasy.mzjava:mzjava-hadoop-proteomics</include>
+                <include>org.expasy.mzjava:mzjava-hadoop-glycomics</include>
             </includes>
 
             <sources>
