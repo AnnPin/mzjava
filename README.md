@@ -1,10 +1,8 @@
-# MzJava
-
-## Overview
+# Overview
 
 The Proteome Informatics Group (PIG) at the Swiss Institute of Bioinformatics (SIB) is involved in the development of proteomics applications and services mainly available at [ExPASy](http://www.expasy.ch/) server.
 
-###Git
+#Git
 
 To allow modular development the project has been split into separate repositories. The parent project is [mzjava](https://bitbucket.org/sib-pig/mzjava) and there are separate repositories for [mzjava-core](https://bitbucket.org/sib-pig/mzjava-core), [mzjava-proteomics](https://bitbucket.org/sib-pig/mzjava-proteomics) and [mzjava-glycomics](https://bitbucket.org/sib-pig/mzjava-glycomics). 
 
@@ -18,7 +16,7 @@ git clone https://me@bitbucket.org/sib-pig/mzjava-proteomics.git     #replacing 
 git clone https://me@bitbucket.org/sib-pig/mzjava-glycomics.git      #replacing me with your git user name
 ```
 
-### Contribution guidelines
+# Contribution guidelines
 
 To contribute to the MzJava project follow the [forking workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). More details can be found on this [page](http://www.techrepublic.com/blog/software-engineer/contribute-to-bitbucket-projects-using-forks-and-pull-requests/) and [video](http://www.youtube.com/watch?v=ssDHUyrQ8nI).
 
