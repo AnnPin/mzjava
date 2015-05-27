@@ -6,7 +6,7 @@ MzJava is an on-going open-source project providing classes for the analysis of 
 
 #Git
 
-To allow modular development the project has been split into separate repositories. The parent project is [mzjava](https://bitbucket.org/sib-pig/mzjava) and there are separate repositories for [mzjava-core](https://bitbucket.org/sib-pig/mzjava-core), [mzjava-proteomics](https://bitbucket.org/sib-pig/mzjava-proteomics) and [mzjava-glycomics](https://bitbucket.org/sib-pig/mzjava-glycomics). 
+To allow modular development the project has been split into separate repositories. The parent repository is [mzjava](https://bitbucket.org/sib-pig/mzjava) and there are separate repositories for [mzjava-core](https://bitbucket.org/sib-pig/mzjava-core), [mzjava-proteomics](https://bitbucket.org/sib-pig/mzjava-proteomics) and [mzjava-glycomics](https://bitbucket.org/sib-pig/mzjava-glycomics). 
 
 To set up the project cd to the directory in which the project is to be cloned and execute the following commands
 ```
