@@ -112,7 +112,7 @@
     <distributionManagement>
         <repository>
             <id>maven-daily</id>
-            <url>file:///var/www/html/maven/</url>
+            <url>file:///work/www/mzjava.expasy.org/maven/</url>
         </repository>
     </distributionManagement>
 </project>
