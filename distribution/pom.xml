@@ -67,26 +67,6 @@
     <build>
         <plugins>
             <plugin>
-                <groupId>com.github.goldin</groupId>
-                <artifactId>timestamp-maven-plugin</artifactId>
-                <version>0.2.5</version>
-                <executions>
-                    <execution>
-                        <id>set-build-timestamp</id>
-                        <goals>
-                            <goal>timestamp</goal>
-                        </goals>
-                        <phase>validate</phase>
-                        <configuration>
-                            <timestamp>
-                                <property>timestamp</property>
-                                <pattern>yyyyMMdd</pattern>
-                            </timestamp>
-                        </configuration>
-                    </execution>
-                </executions>
-            </plugin>
-            <plugin>
                 <artifactId>maven-assembly-plugin</artifactId>
                 <version>2.5.4</version>
                 <executions>
@@ -97,7 +77,7 @@
                             <goal>single</goal>
                         </goals>
                         <configuration>
-                            <finalName>MzJava-${project.version}-${timestamp}</finalName>
+                            <finalName>MzJava-${project.version}-${maven.build.timestamp}</finalName>
                             <outputDirectory>assembly</outputDirectory>
                             <descriptors>
                                 <descriptor>../src/main/assembly/assembly.xml</descriptor>
