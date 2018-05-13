@@ -11,9 +11,9 @@ pipelines:
         caches:
           - maven
         script: # Modify the commands below to build your repository.
+        
           - git clone https://bitbucket.org/sib-pig/mzjava-core.git
           - git clone https://bitbucket.org/sib-pig/mzjava-proteomics.git
           - git clone https://bitbucket.org/sib-pig/mzjava-glycomics.git
-          - mvn clean org.jacoco:jacoco-maven-plugin:prepare-agent package sonar:sonar
           
           - mvn -B verify # -B batch mode makes Maven less verbose
