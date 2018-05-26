@@ -17,3 +17,6 @@ pipelines:
           - git clone https://bitbucket.org/sib-pig/mzjava-glycomics.git
           
           - mvn -B clean org.jacoco:jacoco-maven-plugin:prepare-agent package sonar:sonar -Dsonar.host.url=https://sonarcloud.io -Dsonar.organization=$SONAR_ORGANIZATION -Dsonar.login=$SONAR_LOGIN
+          
+          - curl -X POST "https://$DEPLOY_PASSWORD@api.bitbucket.org/2.0/repositories/sib-pig/mzjava/downloads" --form files=@"/mzJava"
+
