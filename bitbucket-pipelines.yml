@@ -12,6 +12,8 @@ pipelines:
           - maven
         script: # Modify the commands below to build your repository.
         
+          - bash configure-maven.sh
+        
           - git clone https://bitbucket.org/sib-pig/mzjava-core.git
           - git clone https://bitbucket.org/sib-pig/mzjava-proteomics.git
           - git clone https://bitbucket.org/sib-pig/mzjava-glycomics.git
