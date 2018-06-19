@@ -5,4 +5,5 @@ sed -i~ "/<servers>/ a\
   <id>private-repo</id>\
   <username>${MAVEN_USERNAME}</username>\
   <password>${MAVEN_PASSWORD}</password>\
-</server>" /usr/share/maven/conf/settings.xml
+</server>
+</servers>" /usr/share/maven/conf/settings.xml
