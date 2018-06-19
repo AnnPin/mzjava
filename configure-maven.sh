@@ -2,8 +2,8 @@
 
 sed -i~ "/<servers>/ a\
 <server>\
-  <id>private-repo</id>\
+  <id>mzjava-repo</id>\
   <username>${MAVEN_USERNAME}</username>\
   <password>${MAVEN_PASSWORD}</password>\
-</server>
+</server>\
 </servers>" /usr/share/maven/conf/settings.xml
