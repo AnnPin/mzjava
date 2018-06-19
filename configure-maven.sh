@@ -1,9 +1,8 @@
 #!/bin/bash
 
-sed -i~ a\ 
-"/<servers>/
+sed -i~ "/<servers>/ a\
 <server>\
-  <id>mzjava-repo</id>\
+  <id>private-repo</id>\
   <username>${MAVEN_USERNAME}</username>\
   <password>${MAVEN_PASSWORD}</password>\
 </server>" /usr/share/maven/conf/settings.xml
