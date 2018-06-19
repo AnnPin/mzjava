@@ -1,6 +1,7 @@
 #!/bin/bash
 
-sed -i~ "/<servers>/ a\
+sed -i~ a\ 
+"/<servers>/
 <server>\
   <id>mzjava-repo</id>\
   <username>${MAVEN_USERNAME}</username>\
