@@ -6,3 +6,4 @@ target
 coverage-error.log
 mzjava.iml
 distribution/distribution.iml
+distribution/assembly

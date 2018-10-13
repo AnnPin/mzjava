@@ -64,35 +64,41 @@
         </dependency>
     </dependencies>
 
-    <build>
-        <plugins>
-            <plugin>
-                <artifactId>maven-assembly-plugin</artifactId>
-                <version>2.5.4</version>
-                <executions>
-                    <execution>
-                        <id>distro-assembly</id>
-                        <phase>package</phase>
-                        <goals>
-                            <goal>single</goal>
-                        </goals>
-                        <configuration>
-                            <finalName>MzJava-${project.version}-${maven.build.timestamp}</finalName>
-                            <outputDirectory>assembly</outputDirectory>
-                            <descriptors>
-                                <descriptor>../src/main/assembly/assembly.xml</descriptor>
-                            </descriptors>
-                        </configuration>
-                    </execution>
-                </executions>
-            </plugin>
-        </plugins>
-    </build>
+    <profiles>
+        <profile>
+            <id>Run assembly</id>
 
-    <distributionManagement>
-        <repository>
-            <id>maven-daily</id>
-            <url>file:///work/www/mzjava.expasy.org/maven/</url>
-        </repository>
-    </distributionManagement>
+            <build>
+                <plugins>
+                    <plugin>
+                        <artifactId>maven-assembly-plugin</artifactId>
+                        <version>2.5.4</version>
+                        <executions>
+                            <execution>
+                                <id>distro-assembly</id>
+                                <phase>package</phase>
+                                <goals>
+                                    <goal>single</goal>
+                                </goals>
+                                <configuration>
+                                    <finalName>MzJava-${project.version}-${maven.build.timestamp}</finalName>
+                                    <outputDirectory>assembly</outputDirectory>
+                                    <descriptors>
+                                        <descriptor>../src/main/assembly/assembly.xml</descriptor>
+                                    </descriptors>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                </plugins>
+            </build>
+
+            <distributionManagement>
+                <repository>
+                    <id>maven-daily</id>
+                    <url>file:///work/www/mzjava.expasy.org/maven/</url>
+                </repository>
+            </distributionManagement>
+        </profile>
+    </profiles>
 </project>
