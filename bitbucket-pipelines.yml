@@ -12,8 +12,11 @@ pipelines:
           - maven
         script: # Modify the commands below to build your repository.
         
+          - bash configure-maven.sh
+        
           - git clone https://bitbucket.org/sib-pig/mzjava-core.git
           - git clone https://bitbucket.org/sib-pig/mzjava-proteomics.git
           - git clone https://bitbucket.org/sib-pig/mzjava-glycomics.git
           
-          - mvn -B clean org.jacoco:jacoco-maven-plugin:prepare-agent package sonar:sonar -Dsonar.host.url=https://sonarcloud.io -Dsonar.organization=$SONAR_ORGANIZATION -Dsonar.login=$SONAR_LOGIN
+          - mvn -B clean org.jacoco:jacoco-maven-plugin:prepare-agent deploy sonar:sonar -Dsonar.host.url=https://sonarcloud.io -Dsonar.organization=$SONAR_ORGANIZATION -Dsonar.login=$SONAR_LOGIN
+

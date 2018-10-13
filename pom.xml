@@ -119,12 +119,30 @@
                 </executions>
             </plugin>
         </plugins>
+        <extensions>
+            <extension>
+                <groupId>org.kuali.maven.wagons</groupId>
+                <artifactId>maven-s3-wagon</artifactId>
+                <version>1.2.1</version>
+            </extension>
+        </extensions>
     </build>
 
-    <distributionManagement>
+   <!-- <distributionManagement>
         <repository>
             <id>maven-daily</id>
             <url>file:///work/www/mzjava.expasy.org/maven/</url>
         </repository>
-    </distributionManagement>
+    </distributionManagement> -->
+    
+    <distributionManagement>
+      <snapshotRepository>
+          <id>mzjava-repo</id>
+          <url>s3://mzjava-repo/snapshot</url>
+      </snapshotRepository>
+      <repository>
+          <id>mzjava-repo</id>
+          <url>s3://mzjava-repo/release</url>
+      </repository>
+  </distributionManagement>
 </project>
